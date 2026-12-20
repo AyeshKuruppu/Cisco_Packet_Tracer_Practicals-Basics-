@@ -1,11 +1,11 @@
 
 
+# Cisco_Packet_Tracer_Practical3  – Router Topology
 
-# Cisco Packet Tracer – Router Topology
+<img width="1132" height="497" alt="Screenshot 2026-12-16 191904" src="https://github.com/user-attachments/assets/c4528ae1-895d-4483-af16-6d34d1b01fc5" />
 
-<img width="1132" height="497" alt="Screenshot 2026-12-16 191904" src="https://github.com/user-attachments/assets/3627be7a-7da7-4487-82ae-0450d5341d4d" />
 
-# Cisco_Packet_Tracer_Practical3
+
 
 ## 📌 Overview
 
