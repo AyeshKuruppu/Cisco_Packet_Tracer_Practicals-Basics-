@@ -1,5 +1,8 @@
 # Cisco Packet Tracer – VLAN Configuration (Practical 02)
 
+<img width="1078" height="577" alt="Screenshot 2026-12-16 190620" src="https://github.com/user-attachments/assets/7afd6927-8475-4c5e-bec7-a2df5dac6eab" />
+
+
 ## 📌 Project Overview
 
 This project demonstrates **VLAN (Virtual Local Area Network) configuration** using Cisco Packet Tracer. It involves configuring multiple VLANs across two Cisco 2960 switches and establishing communication between devices belonging to the same VLAN.
@@ -13,8 +16,6 @@ This project demonstrates **VLAN (Virtual Local Area Network) configuration** us
 - Verify that PCs belonging to different VLANs cannot communicate.
 - Establish communication between PC0 and PC4 through two switches.
 
-## 🖥️ Network Topology
-<img width="1078" height="577" alt="Screenshot 2026-12-16 190620" src="https://github.com/user-attachments/assets/96468613-aa03-4b7a-9e32-f1a569dca3c8" />
 
 **Devices Used:**
 - 2 × Cisco 2960-24TT Switches
