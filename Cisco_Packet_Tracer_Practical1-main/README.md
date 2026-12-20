@@ -1,5 +1,5 @@
-<img width="1060" height="570" alt="Screenshot 2026-12-16 185011" src="https://github.com/user-attachments/assets/d08a8e6c-d711-4019-ab0a-c44399a1af42" />
 # 🌐 Cisco Packet Tracer – Practical 01
+<img width="1060" height="570" alt="Screenshot 2026-12-16 185011" src="https://github.com/user-attachments/assets/61a5a1c4-d768-4c39-9c4e-67add8d6f149" />
 
 
 ## 📌 Practical Overview
